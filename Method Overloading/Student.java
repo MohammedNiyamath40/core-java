@@ -1,0 +1,31 @@
+class Student{
+    static void studentInfo(long registerNumber){
+        System.out.println(registerNumber);
+    }
+
+    static void studentInfo(String name, char section){
+        System.out.println(name);
+        System.out.println(section);
+    }
+
+    static void studentInfo(byte semester, float cgpa, boolean isDayScholar){
+        System.out.println(semester);
+        System.out.println(cgpa);
+        System.out.println(isDayScholar);
+    }
+
+    static void studentInfo(short admissionYear, double attendancePercent, String branch, boolean hasScholarship){
+        System.out.println(admissionYear);
+        System.out.println(attendancePercent);
+        System.out.println(branch);
+        System.out.println(hasScholarship);
+    }
+
+    static void studentInfo(int rollNo, String college, char grade, byte backlogs, boolean isGraduated){
+        System.out.println(rollNo);
+        System.out.println(college);
+        System.out.println(grade);
+        System.out.println(backlogs);
+        System.out.println(isGraduated);
+    }
+}
