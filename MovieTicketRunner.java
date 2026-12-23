@@ -1,0 +1,54 @@
+class MovieTicketRunner{
+	public static void main(String[] movie){
+		System.out.println(MovieTicket.multiplexChain);
+		MovieTicket obj1 = new MovieTicket();
+		System.out.println(obj1.movieName);
+		System.out.println(obj1.bookingReferenceNumber);
+		System.out.println(obj1.theaterCode);
+		System.out.println(obj1.releaseYear);
+		System.out.println(obj1.screenNumber);
+		System.out.println(obj1.durationHours);
+		System.out.println(obj1.seatTier);
+		System.out.println(obj1.is3DMovie);
+		System.out.println("--------------------------------------------------");
+		MovieTicket obj2 = new MovieTicket();
+		System.out.println(obj2.movieName);
+		System.out.println(obj2.bookingReferenceNumber);
+		System.out.println(obj2.theaterCode);
+		System.out.println(obj2.releaseYear);
+		System.out.println(obj2.screenNumber);
+		System.out.println(obj2.durationHours);
+		System.out.println(obj2.seatTier);
+		System.out.println(obj2.is3DMovie);
+		System.out.println("--------------------------------------------------");
+		MovieTicket obj3 = new MovieTicket();
+		System.out.println(obj3.movieName);
+		System.out.println(obj3.bookingReferenceNumber);
+		System.out.println(obj3.theaterCode);
+		System.out.println(obj3.releaseYear);
+		System.out.println(obj3.screenNumber);
+		System.out.println(obj3.durationHours);
+		System.out.println(obj3.seatTier);
+		System.out.println(obj3.is3DMovie);
+		System.out.println("--------------------------------------------------");
+		MovieTicket obj4 = new MovieTicket();
+		System.out.println(obj4.movieName);
+		System.out.println(obj4.bookingReferenceNumber);
+		System.out.println(obj4.theaterCode);
+		System.out.println(obj4.releaseYear);
+		System.out.println(obj4.screenNumber);
+		System.out.println(obj4.durationHours);
+		System.out.println(obj4.seatTier);
+		System.out.println(obj4.is3DMovie);
+		System.out.println("--------------------------------------------------");
+		MovieTicket obj5 = new MovieTicket();
+		System.out.println(obj5.movieName);
+		System.out.println(obj5.bookingReferenceNumber);
+		System.out.println(obj5.theaterCode);
+		System.out.println(obj5.releaseYear);
+		System.out.println(obj5.screenNumber);
+		System.out.println(obj5.durationHours);
+		System.out.println(obj5.seatTier);
+		System.out.println(obj5.is3DMovie);
+	}
+}
