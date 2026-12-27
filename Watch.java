@@ -7,6 +7,7 @@ class Watch{
 		System.out.println(watchInfo(22));
 		System.out.println(watchInfo(15000));
 	}
+	
 	static void watchInfo(){
 		System.out.println("Fossil");
 	}
