@@ -1,0 +1,62 @@
+class India{
+	
+	static void states(){
+		System.out.println("In India Their are 28 States: ");
+		System.out.println("1. Andhra Pradesh");
+		System.out.println("2. Arunachal Pradesh");
+		System.out.println("3. Assam");
+		System.out.println("4. Bihar");
+		System.out.println("5. Chhattisgarh");
+		System.out.println("6. Goa");
+		System.out.println("7. Gujarat");
+		System.out.println("8. Haryana");
+		System.out.println("9. Himachal Pradesh");
+		System.out.println("10. Jharkhand");
+		System.out.println("11. Karnataka");
+		System.out.println("12. Kerala");
+		System.out.println("13. Madhya Pradesh");
+		System.out.println("14. Maharashtra");
+		System.out.println("15. Manipur");
+		System.out.println("16. Meghalaya");
+		System.out.println("17. Mizoram");
+		System.out.println("18. Nagaland");
+		System.out.println("19. Odisha");
+		System.out.println("20. Punjab");
+		System.out.println("21. Rajasthan");
+		System.out.println("22. Sikkim");
+		System.out.println("23. Tamil Nadu");
+		System.out.println("24. Telangana");
+		System.out.println("25. Tripura");
+		System.out.println("26. Uttar Pradesh");
+		System.out.println("27. Uttarakhand");
+		System.out.println("28. West Bengal");
+		IndiaStates.andhraPradesh();
+		IndiaStates.arunachalPradesh();
+		IndiaStates.assam();
+		IndiaStates.bihar();
+		IndiaStates.chhattisgarh();
+		IndiaStates.goa();
+		IndiaStates.gujarat();
+		IndiaStates.haryana();
+		IndiaStates.himachalPradesh();
+		IndiaStates.jharkhand();
+		IndiaStates.karnataka();
+		IndiaStates.kerala();
+		IndiaStates.madhyaPradesh();
+		IndiaStates.maharashtra();
+		IndiaStates.manipur();
+		IndiaStates.meghalaya();
+		IndiaStates.mizoram();
+		IndiaStates.nagaland();
+		IndiaStates.odisha();
+		IndiaStates.punjab();
+		IndiaStates.rajasthan();
+		IndiaStates.sikkim();
+		IndiaStates.tamilNadu();
+		IndiaStates.telangana();
+		IndiaStates.tripura();
+		IndiaStates.uttarPradesh();
+		IndiaStates.uttarakhand();
+		IndiaStates.westBengal();
+	}
+}
